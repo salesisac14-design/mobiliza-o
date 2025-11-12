@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denuncie Problemas da Cidade</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="/Style/Central2.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <h1><i class='bx bxs-city'></i> Denuncie<span>Já</span></h1>
+      <p>Ajude a prefeitura a melhorar sua cidade!</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h2><i class='bx bxs-megaphone'></i> Registrar Problema</h2>
+      <form id="formDenuncia">
+        <div class="input-group">
+          <label for="nome">Seu nome (opcional):</label>
+          <input type="text" id="nome" placeholder="Ex: Maria Silva">
+        </div>
+
+        <div class="input-group">
+          <label for="local">Local do problema: <span class="required">*</span></label>
+          <input type="text" id="local" required placeholder="Ex: Rua das Flores, nº 100">
+        </div>
+
+        <div class="input-group">
+          <label for="tipo">Tipo de problema: <span class="required">*</span></label>
+          <select id="tipo" required>
+            <option value="">Selecione...</option>
+            <option value="buraco">Buraco na rua</option>
+            <option value="agua">Falta de água</option>
+            <option value="iluminacao">Iluminação pública</option>
+            <option value="lixo">Lixo acumulado</option>
+            <option value="outros">Outros</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label for="descricao">Descrição: <span class="required">*</span></label>
+          <textarea id="descricao" rows="4" required placeholder="Descreva o problema com detalhes..."></textarea>
+        </div>
+
+        <button type="submit">
+          <i class='bx bxs-paper-plane'></i> Enviar Denúncia
+        </button>
+      </form>
+    </section>
+
+    <section class="lista" id="listaProblemas">
+      <h2><i class='bx bxs-list-ul'></i> Problemas Registrados</h2>
+      <div id="itens"></div>
+    </section>
+  </main>
+
+  <script src="/Script/Central.js"></script>
+</body>
+</html>

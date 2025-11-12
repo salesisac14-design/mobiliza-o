@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde: #27ae60;
+    --azul: #2980b9;
+    --cinza: #2c3e50;
+    --claro: #ecf0f1;
+    --branco: #ffffff;
+    --destaque: #a8e6cf;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f8f9fa;
+    color: var(--cinza);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header-principal {
+    background: var(--branco);
+    padding: 18px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-principal .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area img {
+    height: 50px;
+    transition: transform 0.3s ease;
+}
+
+.logo-area img:hover {
+    transform: scale(1.1);
+}
+
+.menu-navegacao a {
+    margin-left: 30px;
+    font-weight: 600;
+    color: var(--cinza);
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative;
+}
+
+.menu-navegacao a:hover,
+.menu-navegacao a.active {
+    color: var(--verde);
+}
+
+.menu-navegacao a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--verde);
+    border-radius: 2px;
+}
+
+.login {
+    background: var(--verde);
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.login:hover {
+    background: #219653;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+}
+
+.secao-destaque {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--destaque) 0%, #dcedc1 100%);
+    text-align: center;
+}
+
+.hero-central {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.logo-hero {
+    width: 180px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+.hero-central h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: var(--cinza);
+}
+
+.hero-central h1 span {
+    color: var(--verde);
+    font-weight: 700;
+}
+
+.hero-central h1 strong {
+    color: var(--azul);
+}
+
+.hero-central p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-denunciar {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--verde);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 17px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(39, 174, 96, 0.3);
+}
+
+.btn-denunciar:hover {
+    background: #219653;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(39, 174, 96, 0.4);
+}
+
+.noticias {
+    padding: 60px 0;
+    background: var(--branco);
+}
+
+.bloco-noticia {
+    background: var(--claro);
+    padding: 25px;
+    border-radius: 16px;
+    border-left: 5px solid var(--verde);
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.bloco-noticia:hover {
+    transform: translateY(-5px);
+}
+
+.bloco-noticia .data {
+    display: block;
+    font-weight: 600;
+    color: var(--verde);
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.bloco-noticia p {
+    font-size: 16px;
+    color: #444;
+}
+
+.link-todas-noticias {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--verde);
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.link-todas-noticias:hover {
+    color: var(--azul);
+    gap: 12px;
+}
+
+.footer {
+    background: var(--cinza);
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #a8e6cf;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+    .hero-central h1 {
+        font-size: 32px;
+    }
+    .menu-navegacao a {
+        margin-left: 15px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-principal .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .menu-navegacao {
+        order: 3;
+    }
+    .hero-central h1 {
+        font-size: 28px;
+    }
+    .hero-central p {
+        font-size: 16px;
+    }
+    .logo-hero {
+        width: 140px;
+    }
+}
