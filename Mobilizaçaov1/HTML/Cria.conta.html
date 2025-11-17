@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta</title>
+    <link rel="stylesheet" href="/CSS/Cria conta.css">
+</head>
+<body class="main-content-wrapper">
+    <div class="container">
+        <form id="formCadastro" onsubmit="salvarCadastro(event)">
+            <h2>Criar Conta</h2>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+
+            <label for="senha">Crie uma senha:</label>
+            <input type="password" id="senha" name="senha" placeholder="Mínimo 6 caracteres" required minlength="6">
+
+            <button type="submit">Criar Conta</button>
+        </form>
+    </div>
+
+    <script>
+        function salvarCadastro(event) {
+            event.preventDefault();
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const senha = document.getElementById('senha').value;
+            const usuario = { nome, email, senha };
+            localStorage.setItem('usuario', JSON.stringify(usuario));
+            alert("Cadastro realizado com sucesso!");
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+</html>
