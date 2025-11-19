@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botão Adicionar Foto</title>
+    <link rel="stylesheet" href="/CSS/butao.css">
+</head>
+<body>
+    <div class="upload-container">
+        
+        <input type="file" id="fileInput" accept="image/*" onchange="previewImage(event)">
+        
+        
+        <label for="fileInput" class="upload-button">
+            Escolher Foto
+        </label>
+        
+        
+        <img id="imagePreview" src="#" alt="Pré-visualização da imagem" style="display: none; max-width: 100%; margin-top: 10px;">
+    </div>
+
+    <script src="/JAVA/butao.js"></script>
+</body>
+</html>
